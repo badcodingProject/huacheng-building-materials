@@ -38,7 +38,7 @@
 
             <div class="relative z-10">
                 <p class="text-sm font-bold uppercase tracking-[0.18em] text-hc-primary">WhatsApp (General Admin)</p>
-                <h2 class="mt-3 text-2xl font-bold text-hc-text">+62 821 1660 7988</h2>
+                <h2 class="mt-3 text-2xl font-bold text-hc-text">+62 821-1660-7988</h2>
                 <p class="mt-3 text-hc-softText">General Admin / 综合行政</p>
                 <a href="https://wa.me/6282116607988?text={{ urlencode('Halo, apakah boleh menanyakan soal produk-produknya?') }}" class="mt-5 inline-flex rounded-full bg-hc-primary px-6 py-3 text-sm font-bold text-white transition hover:bg-hc-primaryDark">
                     Chat WhatsApp
